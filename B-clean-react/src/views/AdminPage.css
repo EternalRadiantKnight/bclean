@@ -1,0 +1,129 @@
+.page {
+  background-color: #f5f5dc;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  text-align: center;
+  font-size: 28px;
+  margin: 20px 0;
+  color: black;
+}
+
+.admin-panels {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.panel {
+  background-color: #FBE9DC;
+  padding: 20px;
+  border-radius: 20px;
+  width: 300px;
+}
+
+.panel-title {
+  background-color: #1E6C4C;
+  color: black;
+  text-align: center;
+  padding: 10px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  font-size: 18px;
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.add-btn {
+  background-color: #1E6C4C;
+  color: black;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.list-item {
+  background-color: #C2E8CE;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  gap: 15px;
+}
+
+.edit-btn,
+.delete-btn {
+  background-color: transparent;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  color: black;
+  margin-left: 6px;
+}
+
+.icon-actions {
+  display: flex;
+  align-items: center;
+}
+
+.list-item span:nth-child(2) {
+  flex: 1;
+  word-break: break-word;
+}
+
+
+.modal-backdrop {
+  position: fixed; top: 0; left: 0; width: 100vw; height: 100vh;
+  background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: #fff; padding: 2rem; border-radius: 8px; min-width: 300px;
+}
+
+.button-container {
+  display: flex;
+  gap: 5rem;
+  margin-top: 1.5rem;
+}
+
+.button {
+  padding: 0.75rem 2rem;
+  background-color: #86c232;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #6fa12a;
+}
+
+/* Posisi tombol seperti .user-level */
+.sign-out-container {
+  margin: 10px 20px;
+  align-self: flex-end;
+}

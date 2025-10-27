@@ -1,0 +1,149 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #a9d6a0;
+    padding: 16px 32px;
+}
+
+.header-section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+}
+
+.header-section.center {
+    justify-content: center;
+}
+
+.header-section.left {
+    justify-content: flex-start;
+}
+
+.header-section.right {
+    justify-content: flex-end;
+}
+
+.logo {
+    height: 60px;
+}
+
+.user-icon{
+    width: 45px;
+    height: 50px;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 3rem;
+}
+
+.nav-buttons button {
+    padding: 10px 32px;
+    border-radius: 20px;
+    border: none;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+    min-width: 120px;
+}
+
+.nav-buttons button:hover {
+    background-color: #ddd;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    background-color: #4d9360;
+    padding: 20px 50px;
+    font-family: Arial, sans-serif;
+    flex-wrap: wrap;
+}
+
+.footer-section {
+    flex: 1;
+    padding: 10px;
+    text-align: left;
+}
+
+.footer-left {
+    max-width: 33%;
+}
+
+.footer-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    height: 100%;
+}
+
+.footer-right {
+    text-align: right;
+    max-width: 33%;
+}
+
+.footer-logo {
+    width: 80px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.footer-brand {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.footer-address {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-recycle {
+    width: 120px;
+    height: auto;
+}
+
+.footer-contact-title {
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.footer-contact-info {
+    font-size: 14px;
+    line-height: 1.6;
+    word-break: break-word;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-left,
+    .footer-right {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .footer-contact-info {
+        text-align: center;
+    }
+
+    .footer-recycle {
+        align-items: center;
+    }
+
+    .footer-logo {
+        margin: 0 auto;
+        align-items: center;
+    }
+}

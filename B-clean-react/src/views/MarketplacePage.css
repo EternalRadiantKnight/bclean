@@ -1,0 +1,151 @@
+.page-container {
+  background-color: #FFFBEA;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  padding: 2rem 10%;
+  background-color: transparent; /* biar ikut .page-container */
+}
+
+.item-image {
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
+}
+
+.btn-cart {
+  margin-top: 0.5rem;
+  padding: 0.25rem 0.5rem;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.75rem;
+}
+
+.btn-cart:hover {
+  background-color: #45a049;
+}
+
+.cart-section {
+  max-width: 600px;
+  margin: 2rem auto;
+  background: white;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.cart-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.cart-section li {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.btn-remove {
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 0 0.5rem;
+}
+
+.btn-checkout {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-checkout:hover {
+  background-color: #0069d9;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin: 0.5rem 0;
+  justify-content: center;
+}
+
+.quantity-control input {
+  width: 40px;
+  padding: 0.25rem;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Optional: Grid layout for items */
+.items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+.item-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.item-name {
+  margin: 0.5rem 0;
+}
+
+.item-price {
+  font-weight: bold;
+  color: #333;
+}
+
+.item-status {
+  font-size: 0.85rem;
+  color: #777;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+}
+
+.search-bar-container {
+  text-align: center;
+  margin: 1rem 0 2rem 0;
+}
+
+.search-bar {
+  padding: 0.5rem 1rem;
+  width: 60%;
+  max-width: 400px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.main-content {
+  padding: 2rem 10%;
+}
+
+.item-status.unavailable {
+  color: red;
+  font-weight: bold;
+}
